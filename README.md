@@ -108,3 +108,12 @@ and the production build against a PostgreSQL service container.
 - `docs/TEST_REPORT.md` — testing overview
 - `docs/dev-notes/` — development logs and skill notes (historical)
 - `AGENTS.md` — guidance for coding agents working in this repo
+
+## About this project and my current level
+
+I built Margins as a learning project. Node.js, Express-style REST APIs,
+PostgreSQL, Prisma, and authentication/authorization are my working project
+experience. TypeScript, React, Next.js, NestJS, automated testing, AWS,
+Docker, and CI/CD are beginner/learning areas for me — this repository is
+practice and portfolio evidence at that level, not a claim of senior or
+production expertise.
